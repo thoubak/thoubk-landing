@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ثوبك — خياطك يجيك للبيت</title>
+<meta name="description" content="ثوبك: خياط يجيك لبيتك، يأخذ مقاسك بدقة، والثوب يوصلك جاهز. احجز موعدك من التطبيق.">
+
+<!-- Sent as the destination of an SMS blast, so it is opened on a phone almost every
+     time and its whole job is to get that phone into the right store. -->
+<meta property="og:title" content="ثوبك — خياطك يجيك للبيت">
+<meta property="og:description" content="زيارة وحدة تكفيك أنت وعيالك. احجز من التطبيق.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png">
+
+<style>
+  @font-face { font-family:'Cairo'; font-weight:400; font-display:swap; src:url(Cairo-Regular.ttf); }
+  @font-face { font-family:'Cairo'; font-weight:700; font-display:swap; src:url(Cairo-Bold.ttf); }
+
+  :root { --red:#BE1E27; --ink:#1A1A1A; --muted:#6B7280; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:'Cairo',system-ui,sans-serif; color:var(--ink); background:#fff;
+    min-height:100vh; display:flex; flex-direction:column; align-items:center;
+    padding:40px 22px calc(28px + env(safe-area-inset-bottom,0px)); text-align:center;
+  }
+  .logo { width:140px; margin-bottom:26px; }
+  h1 { font-size:26px; font-weight:700; margin:0 0 10px; line-height:1.4; }
+  .sub { font-size:16px; color:var(--muted); margin:0 0 32px; line-height:1.7; max-width:340px; }
+
+  .btns { width:100%; max-width:340px; display:flex; flex-direction:column; gap:12px; }
+  .btn {
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    height:56px; border-radius:14px; text-decoration:none; font-size:17px; font-weight:700;
+    background:var(--red); color:#fff; box-shadow:0 3px 10px rgba(190,30,39,.25);
+  }
+  .btn:active { background:#9E1820; }
+  .btn--alt { background:#fff; color:var(--red); border:1.5px solid var(--red); box-shadow:none; }
+  .btn svg { width:22px; height:22px; }
+
+  /* The visitor's own platform is promoted; the other stays available but quiet, so a
+     desktop or unknown device still sees both. */
+  .hidden { display:none; }
+
+  .steps { margin:38px 0 0; padding:0; list-style:none; max-width:340px; width:100%; }
+  .steps li { display:flex; align-items:center; gap:12px; text-align:right; font-size:15px; padding:11px 0; border-bottom:1px solid #F0F0F0; }
+  .steps li:last-child { border-bottom:none; }
+  .n { flex:none; width:27px; height:27px; border-radius:50%; background:var(--red); color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+
+  .call { margin-top:32px; font-size:15px; color:var(--muted); }
+  .call a { color:var(--red); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+
+  <img class="logo" src="logo.png" alt="ثوبك">
+
+  <h1>خياطك يجيك للبيت 🧵</h1>
+  <p class="sub">زيارة وحدة تكفيك أنت وعيالك — قياس الجميع بموعد واحد، والثياب توصل لبابك.</p>
+
+  <div class="btns">
+    <a class="btn" id="ios" href="https://apps.apple.com/app/id1237641602">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.5c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.6 0-1.6-.8-2.7-.8-1.4 0-2.7.8-3.4 2-1.5 2.5-.4 6.3 1 8.4.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7 1.2 0 1.6.7 2.7.6 1.1 0 1.8-1 2.5-2 .8-1.2 1.1-2.3 1.1-2.3s-2.1-.8-2.2-3.2zM15 5.9c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.6.6-1 1.6-.9 2.6 1 .1 1.9-.5 2.5-1.2z"/></svg>
+      حمّل من App Store
+    </a>
+    <a class="btn btn--alt" id="android" href="https://play.google.com/store/apps/details?id=com.thawbk.userapp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 20.6l9-9-9-9c-.4.2-.6.6-.6 1.1v15.8c0 .5.2.9.6 1.1zm10.1-7.9l2.3 2.3-9.1 5.2 6.8-7.5zm0-2.4L6.9 2.8 16 8l-2.3 2.3zm4.7 1.2c.5-.3.8-.7.8-1.2s-.3-.9-.8-1.2l-2.1-1.2-2.5 2.4 2.5 2.4 2.1-1.2z"/></svg>
+      حمّل من Google Play
+    </a>
+  </div>
+
+  <ol class="steps">
+    <li><span class="n">١</span> حدّد موقعك واختر الموعد المناسب</li>
+    <li><span class="n">٢</span> الخياط يجيك ويأخذ المقاسات</li>
+    <li><span class="n">٣</span> الثوب يوصلك جاهز لبابك</li>
+  </ol>
+
+  <p class="call">أو اتصل بنا: <a href="tel:0558274020">0558274020</a></p>
+
+<script>
+  // Promote the store that matches the device. Anything else (desktop, unknown) keeps both,
+  // rather than guessing and sending someone to a store they cannot use.
+  (function () {
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPad|iPhone|iPod/.test(ua) || (ua.indexOf("Mac") > -1 && "ontouchend" in document);
+    var isAndroid = /Android/i.test(ua);
+    if (isIOS) {
+      document.getElementById("android").classList.add("hidden");
+    } else if (isAndroid) {
+      var a = document.getElementById("android"), i = document.getElementById("ios");
+      i.classList.add("hidden");
+      a.className = "btn";                       // make Play the primary button
+    }
+  })();
+</script>
+
+</body>
+</html>
